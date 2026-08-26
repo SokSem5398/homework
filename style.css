@@ -1,0 +1,168 @@
+/* =========================
+   Global Styles
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =========================
+   Header
+========================= */
+
+header {
+  text-align: center;
+  background-color: brown;
+  color: white;
+  padding: 20px 10px;
+}
+
+header h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+/* =========================
+   Courses Section
+========================= */
+
+#courses {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =========================
+   Course Card
+========================= */
+
+.course-card {
+  background-color: white;
+  width: 100%;
+  max-width: 350px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+  /* Selector */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Pseudo-class selector */
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Course Title
+========================= */
+
+.course-title {
+  color: brown;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   Description
+========================= */
+
+.course-card p:not(.lecturer) {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   Lecturer
+========================= */
+
+.lecturer {
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   Input
+========================= */
+
+.course-card input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Input focus */
+.course-card input[type="text"]:focus {
+  outline: none;
+  border-color: brown;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* =========================
+   Button
+========================= */
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color:brown;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Button hover */
+.btn:hover {
+  background-color:brown;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+  #courses {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .course-card {
+    max-width: 500px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  header p {
+    font-size: 16px;
+  }
+}
